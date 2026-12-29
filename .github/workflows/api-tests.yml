@@ -38,11 +38,6 @@ jobs:
             -r cli,htmlextra \
             --reporter-htmlextra-export public-report/index.html
 
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
       - name: Upload Pages Artifact
         if: always()
         uses: actions/upload-pages-artifact@v3
